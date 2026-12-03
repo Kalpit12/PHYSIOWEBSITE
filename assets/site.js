@@ -120,4 +120,21 @@
       counters.forEach(run);
     }
   }
+
+  /* Mobile menu */
+  var mbtn = document.querySelector('.mnav-btn'), mnav = document.getElementById('mnav');
+  if (mbtn && mnav) {
+    var setMenu = function (open) {
+      document.body.classList.toggle('menu-open', open);
+      mbtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+      mbtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+      mnav.setAttribute('aria-hidden', open ? 'false' : 'true');
+    };
+    mbtn.addEventListener('click', function () { setMenu(true); if (mclose) mclose.focus(); });
+    var mclose = mnav.querySelector('.mnav-close');
+    if (mclose) mclose.addEventListener('click', function () { setMenu(false); mbtn.focus(); });
+    mnav.querySelectorAll('a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') setMenu(false); });
+    window.addEventListener('resize', function () { if (window.innerWidth > 900) setMenu(false); });
+  }
 })();

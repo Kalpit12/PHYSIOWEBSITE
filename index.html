@@ -12,6 +12,12 @@
 <script src="assets/site.js" defer></script>
 </head>
 <body>
+<div class="mnav" id="mnav" aria-hidden="true">
+<div class="mnav-top"><a href="index.html" aria-label="Imara Physio home" style="display: flex; align-items: center; gap: 10px; color: #E6ECE5; text-decoration: none; font-weight: 600; font-size: 22px; letter-spacing: -0.045em"><svg width="34" height="34" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="12" fill="#D3F26A"></rect><path d="M11.5 14.1 A9 9 0 1 1 28.5 14.1" fill="none" stroke="#0D1411" stroke-width="1.7" stroke-linecap="round" stroke-dasharray="0.1 3.3"></path><path d="M20 19v11" stroke="#0D1411" stroke-width="4.6" stroke-linecap="round"></path><circle cx="20" cy="11" r="3.4" fill="#0D1411"></circle></svg>imara</a><button class="mnav-close" type="button" aria-label="Close menu"><span></span><span></span></button></div>
+<nav aria-label="Mobile"><a href="index.html" aria-current="page">Home<span>→</span></a><a href="treatments.html">Treatments<span>→</span></a><a href="about.html">About<span>→</span></a><a href="pricing.html">Pricing<span>→</span></a><a href="journal.html">Journal<span>→</span></a><a href="contact.html">Contact<span>→</span></a></nav>
+<a class="mnav-cta" href="contact.html">Book an assessment →</a>
+<div class="mnav-meta"><a href="tel:+254711482300">+254 711 482 300</a><span>Mon–Sat · 7 AM – 8 PM</span></div>
+</div>
 <div style="font-family: Geist, 'Helvetica Neue', Arial, sans-serif; color: #E6ECE5; background: #0D1411; -webkit-font-smoothing: antialiased">
 
 <!-- HERO -->
@@ -24,6 +30,7 @@
 </a>
 <nav class="nv" style="display: flex; gap: 36px; font-size: 14px; color: #B6C0B8"><a class="lnk" href="treatments.html">Treatments</a><a class="lnk" href="about.html">About</a><a class="lnk" href="pricing.html">Pricing</a><a class="lnk" href="journal.html">Journal</a><a class="lnk" href="contact.html">Contact</a></nav>
 <a class="btn" href="contact.html" style="display: flex; align-items: center; gap: 10px; padding: 12px 20px; border: 1px solid #34413A; border-radius: 999px; font-size: 14px; min-height: 44px; box-sizing: border-box">Book a visit <span class="ar" style="display: inline-block">→</span></a>
+<button class="mnav-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mnav"><span></span><span></span></button>
 </header>
 
 <div class="hg" style="display: grid; grid-template-columns: 1fr 1.02fr; gap: clamp(40px, 5vw, 96px); align-items: center; padding: clamp(24px, 4vw, 56px) 0 112px">
@@ -102,7 +109,7 @@
 
 <!-- APPROACH -->
 <section id="approach" style="background: #F1F3EE; color: #0D1411">
-<div style="max-width: 1320px; margin: 0 auto; padding: 128px clamp(20px, 4vw, 56px); display: flex; flex-direction: column; gap: 72px">
+<div style="max-width: 1320px; margin: 0 auto; padding: clamp(64px, 10vw, 128px) clamp(20px, 4vw, 56px); display: flex; flex-direction: column; gap: 72px">
 <div class="hg" style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end">
 <h2 class="big" style="margin: 0; font-size: 64px; line-height: 1; letter-spacing: -0.04em; font-weight: 500; text-wrap: balance">Treatment with a <em style="font-family: Newsreader, Georgia, serif; font-weight: 300">beginning</em>, middle and end.</h2>
 <p style="margin: 0; max-width: 440px; font-size: 17px; line-height: 1.6; color: #4A554F">No open-ended sessions. Every patient gets a diagnosis, a timeline and milestones, so you always know where you are in your recovery.</p>
@@ -117,12 +124,12 @@
 <h3 style="margin: 0; font-size: 28px; letter-spacing: -0.02em; font-weight: 500">Find the real cause</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A554F">An unhurried first session: history, movement screen and a diagnosis explained in plain language.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border-left: 1px solid #C9CFC6">
+<div style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border-left: 1px solid #C9CFC6" class="step">
 <span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #4A554F">02 — TREAT</span>
 <h3 style="margin: 0; font-size: 28px; letter-spacing: -0.02em; font-weight: 500">Calm the pain</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A554F">Hands-on therapy, dry needling and targeted loading — chosen for your body, not a protocol sheet.</p>
 </div>
-<div style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border-left: 1px solid #C9CFC6">
+<div style="display: flex; flex-direction: column; gap: 20px; padding: 32px; border-left: 1px solid #C9CFC6" class="step">
 <span style="font-family: 'Geist Mono', monospace; font-size: 12px; color: #4A554F">03 — STRENGTHEN</span>
 <h3 style="margin: 0; font-size: 28px; letter-spacing: -0.02em; font-weight: 500">Keep it from coming back</h3>
 <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4A554F">A progressive home programme, tracked session to session so you can see the numbers improve.</p>
@@ -133,7 +140,7 @@
 
 <!-- TREATMENTS -->
 <section id="treat" style="background: #F1F3EE; color: #0D1411; border-top: 1px solid #DCE0D8">
-<div style="max-width: 1320px; margin: 0 auto; padding: 112px clamp(20px, 4vw, 56px) 128px; display: flex; flex-direction: column; gap: 56px">
+<div style="max-width: 1320px; margin: 0 auto; padding: clamp(64px, 10vw, 112px) clamp(20px, 4vw, 56px) clamp(64px, 10vw, 128px); display: flex; flex-direction: column; gap: 56px">
 <div style="display: flex; justify-content: space-between; align-items: flex-end; flex-wrap: wrap; gap: 24px">
 <h2 class="big" style="margin: 0; font-size: 64px; line-height: 1; letter-spacing: -0.04em; font-weight: 500">What we treat</h2>
 <a class="btn" href="treatments.html" style="display: flex; align-items: center; gap: 10px; padding: 14px 22px; border: 1px solid #0D1411; border-radius: 999px; font-size: 14px">All treatments <span class="ar" style="display: inline-block">→</span></a>
@@ -151,7 +158,7 @@
 
 <!-- TEAM -->
 <section id="team" style="background: #F1F3EE; color: #0D1411; border-top: 1px solid #DCE0D8">
-<div style="max-width: 1320px; margin: 0 auto; padding: 112px clamp(20px, 4vw, 56px) 128px; display: flex; flex-direction: column; gap: 56px">
+<div style="max-width: 1320px; margin: 0 auto; padding: clamp(64px, 10vw, 112px) clamp(20px, 4vw, 56px) clamp(64px, 10vw, 128px); display: flex; flex-direction: column; gap: 56px">
 <div class="hg" style="display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: end">
 <h2 class="big" style="margin: 0; font-size: 64px; line-height: 1; letter-spacing: -0.04em; font-weight: 500">The people who'll <em style="font-family: Newsreader, Georgia, serif; font-weight: 300">get you there</em>.</h2>
 <p style="margin: 0; max-width: 440px; font-size: 17px; line-height: 1.6; color: #4A554F">Every therapist is registered with the Physiotherapy Council of Kenya. You see the same person from first assessment to discharge.</p>
@@ -166,7 +173,7 @@
 
 <!-- TESTIMONIAL -->
 <section style="background: #0D1411">
-<div style="max-width: 1100px; margin: 0 auto; padding: 136px clamp(20px, 4vw, 56px); display: flex; flex-direction: column; gap: 40px">
+<div style="max-width: 1100px; margin: 0 auto; padding: clamp(64px, 10vw, 136px) clamp(20px, 4vw, 56px); display: flex; flex-direction: column; gap: 40px">
 <span style="font-family: 'Geist Mono', monospace; font-size: 12px; letter-spacing: .14em; color: #9BA79F">PATIENT STORIES</span>
 <p class="big" style="margin: 0; font-family: Newsreader, Georgia, serif; font-style: italic; font-weight: 300; font-size: 52px; line-height: 1.12; letter-spacing: -0.02em; text-wrap: pretty">“I'd been told to give up running. Eight months after my ACL surgery I finished the Nairobi City Marathon 10K — and my physio was waiting at the finish.”</p>
 <div style="display: flex; align-items: center; gap: 16px">
@@ -182,7 +189,7 @@
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(13,20,17,.96) 0%, rgba(13,20,17,.78) 45%, rgba(13,20,17,.35) 100%)"></div>
 <div aria-hidden="true" class="glow" style="position: absolute; width: 520px; height: 520px; right: 8%; top: -160px; border-radius: 50%; background: #D3F26A; opacity: .14; filter: blur(120px)"></div>
 
-<div class="hg" style="position: relative; max-width: 1320px; margin: 0 auto; padding: 140px clamp(20px, 4vw, 56px) 120px; display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(40px, 6vw, 112px); align-items: center">
+<div class="hg" style="position: relative; max-width: 1320px; margin: 0 auto; padding: clamp(64px, 10vw, 140px) clamp(20px, 4vw, 56px) clamp(64px, 10vw, 120px); display: grid; grid-template-columns: 1.15fr 1fr; gap: clamp(40px, 6vw, 112px); align-items: center">
 <div style="display: flex; flex-direction: column; gap: 32px">
 <div style="display: flex; align-items: center; gap: 12px; font-family: 'Geist Mono', monospace; font-size: 11px; letter-spacing: .12em; color: #9BA79F; text-transform: uppercase"><span class="pulse" style="width: 7px; height: 7px; border-radius: 50%; background: #D3F26A"></span>Book your first visit · Westlands</div>
 <h2 style="margin: 0; font-size: clamp(52px, 6.6vw, 100px); line-height: .95; letter-spacing: -0.05em; font-weight: 500; text-wrap: balance">Start with one <em class="hl" style="font-family: Newsreader, Georgia, serif; font-weight: 300; color: #D3F26A">honest</em> assessment.</h2>
@@ -199,7 +206,7 @@
 </div>
 
 <form class="fc" data-booking style="position: relative; display: flex; flex-direction: column; gap: 18px; padding: 32px; border-radius: 28px; background: rgba(13,20,17,.62); backdrop-filter: blur(22px); -webkit-backdrop-filter: blur(22px); border: 1px solid rgba(230,236,229,.14); box-shadow: 0 40px 100px rgba(0,0,0,.5)">
-<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em">Request an appointment</span><span style="font-family: 'Geist Mono', monospace; font-size: 11px; letter-spacing: .12em; color: #9BA79F; text-transform: uppercase">01 / 01</span></div>
+<div style="display: flex; justify-content: space-between; align-items: center"><span style="font-size: 22px; font-weight: 500; letter-spacing: -0.02em">Request an appointment</span><span class="hide-m" style="font-family: 'Geist Mono', monospace; font-size: 11px; letter-spacing: .12em; color: #9BA79F; text-transform: uppercase">01 / 01</span></div>
 <label style="display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Geist Mono', monospace; font-size: 11px; letter-spacing: .12em; color: #9BA79F; text-transform: uppercase">Full name</span><input type="text" placeholder="e.g. Wanjiru Kamau" style="height: 52px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(230,236,229,.16); background: rgba(230,236,229,.06); color: #E6ECE5; font: inherit; font-size: 15px; outline: none; box-sizing: border-box; width: 100%"></label>
 <label style="display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Geist Mono', monospace; font-size: 11px; letter-spacing: .12em; color: #9BA79F; text-transform: uppercase">Phone</span><input type="tel" placeholder="+254 7XX XXX XXX" style="height: 52px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(230,236,229,.16); background: rgba(230,236,229,.06); color: #E6ECE5; font: inherit; font-size: 15px; outline: none; box-sizing: border-box; width: 100%"></label>
 <label style="display: flex; flex-direction: column; gap: 8px"><span style="font-family: 'Geist Mono', monospace; font-size: 11px; letter-spacing: .12em; color: #9BA79F; text-transform: uppercase">What's bothering you?</span><select style="height: 52px; padding: 0 16px; border-radius: 14px; border: 1px solid rgba(230,236,229,.16); background: rgba(230,236,229,.06); color: #E6ECE5; font: inherit; font-size: 15px; outline: none; box-sizing: border-box; width: 100%; appearance: none"><option>Back or neck pain</option><option>Sports injury</option><option>Knee, hip or ankle</option><option>Shoulder or elbow</option><option>After surgery</option><option>Something else</option></select></label>

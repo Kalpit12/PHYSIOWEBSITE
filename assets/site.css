@@ -39,3 +39,50 @@ img{max-width:100%}
 .chip{height:44px;padding:0 20px;border-radius:999px;font:inherit;font-size:14px;cursor:pointer;transition:all .25s;background:transparent;color:#0D1411;border:1px solid #B9C0B5}
 .chip.on{background:#0D1411;color:#E6ECE5;border-color:#0D1411}
 .card[hidden]{display:none!important}
+
+/* ---------- Mobile navigation ---------- */
+.mnav-btn{display:none;width:48px;height:48px;border-radius:50%;border:1px solid #34413A;background:transparent;cursor:pointer;flex-direction:column;align-items:center;justify-content:center;gap:6px;padding:0;position:relative;z-index:60}
+.mnav-btn span{display:block;width:18px;height:1.5px;background:#E6ECE5;transition:transform .35s cubic-bezier(.16,.84,.24,1)}
+.mnav-top{position:absolute;top:20px;left:24px;right:24px;display:flex;justify-content:space-between;align-items:center}
+.mnav-close{width:48px;height:48px;border-radius:50%;border:1px solid #D3F26A;background:transparent;cursor:pointer;position:relative;padding:0}
+.mnav-close span{position:absolute;left:15px;top:23px;width:18px;height:1.5px;background:#E6ECE5}
+.mnav-close span:first-child{transform:rotate(45deg)}.mnav-close span:last-child{transform:rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:55;background:#0D1411;display:flex;flex-direction:column;justify-content:center;gap:32px;padding:96px 24px 40px;font-family:Geist,'Helvetica Neue',Arial,sans-serif;color:#E6ECE5;opacity:0;visibility:hidden;transition:opacity .4s,visibility .4s}
+body.menu-open{overflow:hidden}
+body.menu-open .mnav{opacity:1;visibility:visible}
+.mnav nav{display:flex;flex-direction:column}
+.mnav nav a{display:flex;justify-content:space-between;align-items:center;padding:16px 0;border-bottom:1px solid #1F2A25;font-size:34px;font-weight:500;letter-spacing:-.04em;color:#E6ECE5;text-decoration:none;transform:translateY(16px);opacity:0;transition:transform .5s cubic-bezier(.16,.84,.24,1),opacity .5s}
+.mnav nav a span{font-size:22px;color:#9BA79F}
+.mnav nav a[aria-current="page"]{color:#D3F26A}
+body.menu-open .mnav nav a{transform:none;opacity:1}
+body.menu-open .mnav nav a:nth-child(2){transition-delay:.04s}body.menu-open .mnav nav a:nth-child(3){transition-delay:.08s}body.menu-open .mnav nav a:nth-child(4){transition-delay:.12s}body.menu-open .mnav nav a:nth-child(5){transition-delay:.16s}body.menu-open .mnav nav a:nth-child(6){transition-delay:.2s}
+.mnav-cta{display:flex;align-items:center;justify-content:center;height:58px;border-radius:999px;background:#D3F26A;color:#0D1411;font-weight:500;font-size:16px;text-decoration:none}
+.mnav-meta{display:flex;justify-content:space-between;gap:16px;font-size:14px;color:#9BA79F}
+.mnav-meta a{color:#E6ECE5;text-decoration:none}
+
+/* ---------- Tablet & phone ---------- */
+@media (max-width: 900px){
+  .mnav-btn{display:flex}
+  header.r{padding:20px 0!important}
+  header.r > a.btn{display:none!important}
+  .gl{position:relative!important;left:auto!important;right:auto!important;bottom:auto!important;width:auto!important;max-width:none!important;margin:-72px 16px 0!important;transform:none!important}
+  .drift.bk{position:relative!important;right:auto!important;top:auto!important;bottom:auto!important;width:fit-content;margin:14px 16px 0}
+  .spinb{display:none!important}
+  .gal{grid-template-columns:1fr 1fr!important;grid-auto-rows:200px!important}
+  .gal > div{grid-row:auto!important;grid-column:auto!important}
+  .gal > div:first-child{grid-column:1 / -1!important}
+  .step{border-left:0!important;padding-left:0!important;border-top:1px solid #C9CFC6}
+  p.big{font-size:32px!important}
+  h2.big{font-size:42px!important}
+  .hide-m{display:none!important}
+  a.lnk{display:inline-block;padding:10px 0}
+  input,select,textarea{font-size:16px!important}
+}
+@media (max-width: 520px){
+  .h1{font-size:50px!important}
+  .gal{grid-template-columns:1fr!important}
+  .gal > div:first-child{grid-column:auto!important}
+  .pcard > div:first-of-type{padding-right:0!important}
+  .pcard > span[style*="position: absolute"]{position:static!important;align-self:flex-start;order:-1}
+  .big-wm{font-size:34vw!important}
+}
